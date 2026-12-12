@@ -45,6 +45,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Vigila',
+    url: 'https://github.com/mrguamos/vigila',
+    image: 'vigila-icon.png',
+    content:
+      'System monitor for the macOS menu bar: CPU, GPU, memory, disk, network, temperature and battery, with history graphs and top processes. Built with Rust and GPUI.',
+  },
+  {
     title: 'Copia',
     url: 'https://github.com/mrguamos/copia',
     image: 'copia-icon.png',
