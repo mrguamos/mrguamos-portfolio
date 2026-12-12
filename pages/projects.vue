@@ -45,6 +45,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Spatia',
+    url: 'https://github.com/mrguamos/spatia',
+    image: 'spatia-icon.png',
+    content:
+      'Disk space visualizer for macOS: scans a disk into a ring chart you can click through, then moves what you pick to the Trash in one go. Built with Rust and GPUI.',
+  },
+  {
     title: 'Vigila',
     url: 'https://github.com/mrguamos/vigila',
     image: 'vigila-icon.png',
