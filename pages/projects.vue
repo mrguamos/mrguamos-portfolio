@@ -45,6 +45,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Tessera',
+    url: 'https://github.com/mrguamos/tessera',
+    image: 'tessera-icon.png',
+    content:
+      'Window snapper for the macOS menu bar: halves, quarters and thirds with shortcuts, the menu or by dragging to a screen edge. Built with Rust and GPUI.',
+  },
+  {
     title: 'Spatia',
     url: 'https://github.com/mrguamos/spatia',
     image: 'spatia-icon.png',
