@@ -10,8 +10,8 @@
         <span class="gradient-text">//</span> Projects
       </h1>
       <p v-reveal="200" class="mt-4 max-w-xl font-light text-slate-400">
-        A few things I built while exploring different stacks: blockchain, edge
-        runtimes, CI pipelines, and frontend frameworks.
+        Things I've built: Mac utilities I release for free, and side projects
+        across blockchain, edge runtimes, CI pipelines, and frontend frameworks.
       </p>
     </section>
 
