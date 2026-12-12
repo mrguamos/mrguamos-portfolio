@@ -23,7 +23,16 @@
         <div
           class="glass rounded-xl p-2.5 transition duration-300 group-hover:scale-110"
         >
-          <Icon :name="icon" class="h-8 w-8" />
+          <NuxtImg
+            v-if="image"
+            format="webp"
+            :src="image"
+            width="64"
+            height="64"
+            :alt="title"
+            class="h-8 w-8"
+          />
+          <Icon v-else :name="icon" class="h-8 w-8" />
         </div>
       </div>
       <p class="mt-6 text-sm font-light leading-relaxed text-slate-400">
@@ -46,7 +55,8 @@
 defineProps<{
   title: string
   url: string
-  icon: string
+  icon?: string
+  image?: string
 }>()
 
 const card = ref<HTMLElement>()

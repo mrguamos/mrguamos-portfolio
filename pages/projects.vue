@@ -25,6 +25,7 @@
           :title="project.title"
           :url="project.url"
           :icon="project.icon"
+          :image="project.image"
           class="h-full"
           >{{ project.content }}</ProjectCards
         >
@@ -37,7 +38,8 @@
 type Project = {
   title: string
   url: string
-  icon: string
+  icon?: string
+  image?: string
   content: string
 }
 
@@ -45,7 +47,7 @@ const projects: Project[] = [
   {
     title: 'Volara',
     url: 'https://github.com/mrguamos/volara',
-    icon: 'fluent-emoji-flat:speaker-high-volume',
+    image: 'volara-icon.png',
     content:
       'Per-app volume mixer for the macOS menu bar, built with Rust, GPUI and Core Audio process taps.',
   },
