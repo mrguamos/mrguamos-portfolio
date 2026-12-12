@@ -45,6 +45,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Copia',
+    url: 'https://github.com/mrguamos/copia',
+    image: 'copia-icon.png',
+    content:
+      'Clipboard history for the macOS menu bar, locked behind Touch ID and encrypted on disk. Built with Rust and GPUI.',
+  },
+  {
     title: 'Volara',
     url: 'https://github.com/mrguamos/volara',
     image: 'volara-icon.png',
