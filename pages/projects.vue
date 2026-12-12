@@ -43,6 +43,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Volara',
+    url: 'https://github.com/mrguamos/volara',
+    icon: 'fluent-emoji-flat:speaker-high-volume',
+    content:
+      'Per-app volume mixer for the macOS menu bar, built with Rust, GPUI and Core Audio process taps.',
+  },
+  {
     title: 'DefiKnight',
     url: 'https://defiknight.mrqg.dev/',
     icon: 'skill-icons:solidity',
