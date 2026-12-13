@@ -45,6 +45,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Cella',
+    url: 'https://github.com/mrguamos/cella',
+    image: 'cella-icon.png',
+    content:
+      'Notch app for macOS: music with synced lyrics, calendar, file tray, clipboard, timers and Claude Code approvals in the MacBook notch. Built with Rust and GPUI.',
+  },
+  {
     title: 'Porta',
     url: 'https://github.com/mrguamos/porta',
     image: 'porta-icon.png',
