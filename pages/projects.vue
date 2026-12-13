@@ -45,6 +45,13 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'Porta',
+    url: 'https://github.com/mrguamos/porta',
+    image: 'porta-icon.png',
+    content:
+      'SSH tunnel manager for the macOS menu bar: local, remote and SOCKS forwards with on/off switches, Keychain passwords and auto-reconnect. Built with Rust and GPUI.',
+  },
+  {
     title: 'Tessera',
     url: 'https://github.com/mrguamos/tessera',
     image: 'tessera-icon.png',
