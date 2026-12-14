@@ -45,6 +45,12 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: 'DefiKnight',
+    url: 'https://defiknight.mrqg.dev/',
+    icon: 'skill-icons:solidity',
+    content: 'Play To Earn Fantasy Medieval Blockchain NFT GAME',
+  },
+  {
     title: 'Cella',
     url: 'https://github.com/mrguamos/cella',
     image: 'cella-icon.png',
@@ -92,12 +98,6 @@ const projects: Project[] = [
     image: 'volara-icon.png',
     content:
       'Per-app volume mixer for the macOS menu bar, built with Rust, GPUI and Core Audio process taps.',
-  },
-  {
-    title: 'DefiKnight',
-    url: 'https://defiknight.mrqg.dev/',
-    icon: 'skill-icons:solidity',
-    content: 'Play To Earn Fantasy Medieval Blockchain NFT GAME',
   },
   {
     title: 'TikTok Downloader',
